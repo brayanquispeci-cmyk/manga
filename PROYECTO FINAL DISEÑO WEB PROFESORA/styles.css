@@ -1,0 +1,278 @@
+/* Tema oscuro general */
+body.dark-theme {
+  background-color: #0d0d0d;
+  color: #fdfdfd;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* ENCABEZADO */
+.site-header {
+  background-color: #1a1a1a;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #ffcc00;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: #ff3c38;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-menu li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.nav-menu li a:hover {
+  background-color: #ffcc00;
+  color: #000;
+}
+
+.btn-login {
+  background-color: #ff3c38;
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: #fff;
+}
+
+/* CUERPO PRINCIPAL */
+.inicio-main {
+  padding: 30px;
+}
+
+.mangas-recientes h2 {
+  color: #ffcc00;
+  margin-bottom: 20px;
+  font-size: 24px;
+  border-bottom: 2px solid #ff3c38;
+  display: inline-block;
+}
+
+/* CONTENIDO PRINCIPAL */
+.contenido-principal {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+/* GALERÍA DE MANGAS */
+.manga-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 15px;
+  flex: 1;
+}
+
+.manga-item {
+  background-color: #1f1f1f;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  transition: transform 0.3s;
+  box-shadow: 0 0 5px rgba(255, 204, 0, 0.3);
+}
+
+.manga-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.manga-item p {
+  margin-top: 8px;
+  color: #ffcc00;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.manga-item:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 10px #ff3c38;
+}
+
+/* ANUNCIO LATERAL DERECHO */
+.anuncio-lateral {
+  width: 380px;
+  flex-shrink: 0;
+}
+
+.anuncio-lateral img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid #ff3c38;
+}
+
+/* PIE DE PÁGINA */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #1a1a1a;
+  margin-top: 40px;
+  color: #999;
+  border-top: 2px solid #ffcc00;
+}
+
+/* RESPONSIVE PARA CELULARES */
+@media (max-width: 1000px) {
+  .contenido-principal {
+    flex-direction: column;
+  }
+
+  .manga-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .anuncio-lateral {
+    width: 100%;
+    margin-top: 20px;
+  }
+}
+
+/* Foro */
+.foro-main {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #1a1a1a;
+  
+  border-radius: 10px;
+  color: #fdfdfd;
+  box-shadow: 0 0 10px rgba(255, 60, 56, 0.2);
+}
+
+.foro-main h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ff3c38;
+  font-size: 26px;
+  
+  padding-bottom: 10px;
+}
+
+#comentarioForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#comentario {
+  width: 95%;
+  max-width: 700px;
+  margin: 0 auto;
+  height: 120px;
+  padding: 15px;
+  background-color: #1f1f1f;
+  border: 2px solid #ff3c38;
+  color: #fff;
+  border-radius: 10px;
+  resize: none;
+  display: block;
+}
+
+#comentarioForm button {
+  align-self: flex-end;
+  padding: 10px 20px;
+  background-color: #ff3c38;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#comentarioForm button:hover {
+  background-color: #e63730;
+}
+
+#comentariosContainer {
+  margin-top: 30px;
+}
+
+.comentario {
+  background-color: #1f1f1f;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-left: 4px solid #ffcc00;
+  border-radius: 5px;
+  color: #fdfdfd;
+}
+
+/* Estilo para formulario de login */
+
+/* Estilo para formulario de login coherente con el resto del sitio */
+.login-form {
+  max-width: 400px;
+  margin: 40px auto;
+  background-color: #2c2c2c;
+  border: 3px solid #a52a2a; /* borde rojo */
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 0 10px rgba(255, 60, 56, 0.3); /* efecto rojo suave */
+}
+
+.login-form h2 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 24px;
+  border-bottom: 2px solid #a52a2a;
+  padding-bottom: 10px;
+}
+
+.login-form label {
+  display: block;
+  color: #ddd;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 10px;
+  background-color: #35100f2d; /* fondo translúcido oscuro */
+  border: 2px solid #a52a2a; /* borde rojo sólido */
+  border-radius: 8px;
+  color: #fff;
+  margin-bottom: 20px;
+  font-size: 15px;
+  transition: border 0.3s;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: #ff3c38; /* rojo más vivo al enfocar */
+  box-shadow: 0 0 5px rgba(255, 60, 56, 0.4);
+}
+
+
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff3c38;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-form button:hover {
+  background-color: #d6322f;
+}

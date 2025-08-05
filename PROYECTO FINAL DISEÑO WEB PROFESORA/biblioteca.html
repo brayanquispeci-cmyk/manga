@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Biblioteca | MangaVerse</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="dark-theme">
+  <header class="site-header">
+    <div class="logo">MangaVerse</div>
+    <nav>
+      <ul class="nav-menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="biblioteca.html">Biblioteca</a></li>
+        <li><a href="nosotros.html">Sobre Nosotros</a></li>
+        <li><a href="foro.html">Foro</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="login.html" class="btn-login">Iniciar Sesión</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="inicio-main">
+    <section class="buscador">
+      <input type="text" id="buscar" placeholder="Buscar manga por nombre..." />
+      <select id="filtro-categoria">
+        <option value="todos">Todas las categorías</option>
+        <option value="acción">Acción</option>
+        <option value="aventura">Aventura</option>
+        <option value="romance">Romance</option>
+        <option value="terror">Terror</option>
+      </select>
+    </section>
+
+    <section class="mangas-recientes">
+      <h2>Biblioteca de Mangas</h2>
+      <div class="manga-grid" id="lista-mangas">
+        <div class="manga-item" data-nombre="Blame" data-categoria="acción"><img src="img/manga1.jpg" alt=""><p>Blame</p></div>
+        <div class="manga-item" data-nombre="Dandadan" data-categoria="aventura"><img src="img/manga2.jpg" alt=""><p>Dandadan</p></div>
+        <div class="manga-item" data-nombre="Ichi the Witch" data-categoria="romance"><img src="img/manga7.jpg" alt=""><p>Ichi the Witch</p></div>
+        <div class="manga-item" data-nombre="Kaedegami" data-categoria="terror"><img src="img/manga9.jpg" alt=""><p>Kaedegami</p></div>
+        <div class="manga-item" data-nombre="Kaburabachi" data-categoria="acción"><img src="img/manga6.jpg" alt=""><p>Kaburabachi</p></div>
+        <div class="manga-item" data-nombre="Blue Box" data-categoria="romance"><img src="img/manga8.jpg" alt=""><p>Blue Box</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 MangaVerse. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="biblioteca.js"></script>
+</body>
+</html>
